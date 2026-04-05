@@ -1,0 +1,130 @@
+html{
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*after::{
+    box-sizing: inherit;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+}
+
+li{
+    list-style: none;
+}
+
+h1,h2,h3,p{
+    margin: 0;
+}
+
+.contener1{
+    background-color: #ffffff;
+}
+
+ body{
+    font-family: "Open Sans", sans-serif;
+    max-width: 1740px;
+    padding: 0 10px;
+    margin: 0  auto;
+ }
+
+ .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo {
+    padding-top: 5px;
+}
+
+.header__logo-img {
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header__nav-a {
+  
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+}
+
+.menu__h1-p {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: auto;
+    margin-left: 60px;
+}
+
+.menu__h1 {
+    padding-top: 150px;
+    font-size: 65px;
+}
+
+.menu__p {
+    font-size: 25px;
+    padding-top: 20px;
+}
+
+.menu__a {
+
+}
+
+.menu__social {
+
+}
+
+.menu__photo-social{
+    padding-top: 35px;
+    display: flex;
+    gap: 37px;
+}
+
+.menu__telega{
+    height:95px;
+    width: 95px;
+}
+
+.menu__insta{
+    height:103px;
+    width: 103px;
+}
+
+.menu__viber{
+    height:95px;
+    width: 95px;
+}
+
+.content{
+background-color: #f0f3fe;
+position: relative;
+}
+
+.menu__bio-photo {
+    display: flex;
+    border-radius: 3%;
+    margin-left: auto;
+    margin-bottom: auto;
+    height: 800px;
+    width: 550px;
+}
